@@ -25,6 +25,20 @@ Coming soon! Currently working on building my portfolio.
 ### 📫 Connect with me
 
 - GitHub: [@Wolfiee01](https://github.com/Wolfiee01)
+
+### 🛠️ Languages & Tools
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wolfiee01&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wolfiee01&layout=compact&theme=tokyonight)
 <!--
 **Wolfiee01/Wolfiee01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
